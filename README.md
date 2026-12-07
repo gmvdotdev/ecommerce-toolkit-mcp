@@ -1,6 +1,7 @@
 # GMV E-Commerce Toolkit MCP Server (Offline)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/gmvdotdev/ecommerce-toolkit-mcp/blob/main/LICENSE)
+[![gmvdotdev/ecommerce-toolkit-mcp MCP server](https://glama.ai/mcp/servers/gmvdotdev/ecommerce-toolkit-mcp/badges/score.svg)](https://glama.ai/mcp/servers/gmvdotdev/ecommerce-toolkit-mcp)
 [![Network: Zero / Offline](https://img.shields.io/badge/Network-100%25_Offline-10B981.svg)](#offline--security-guarantees)
 [![Node.js >= 20](https://img.shields.io/badge/Node.js-%3E%3D20-339933.svg)](https://nodejs.org/)
 [![MCP: stdio](https://img.shields.io/badge/MCP-Stdio_Local_Server-111827.svg)](#quick-start)
@@ -182,6 +183,15 @@ npm test
 ```
 
 Runs Node's built-in test runner (`node --test`) across unit tests (`test/tools.test.mjs`) and a full spawned stdio MCP JSON-RPC integration suite (`test/stdio-integration.test.mjs`).
+
+---
+
+## Inspect on Glama
+
+You can inspect and try **`gmvdotdev/ecommerce-toolkit-mcp`** on its [Glama MCP server listing](https://glama.ai/mcp/servers/gmvdotdev/ecommerce-toolkit-mcp) before installing it locally:
+
+- browse all 6 tool definitions and check the live quality and maintenance score
+- test the containerized server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ---
 
