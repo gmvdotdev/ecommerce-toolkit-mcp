@@ -1,0 +1,52 @@
+{
+  "name": "gmv-ecommerce-toolkit-mcp",
+  "version": "1.0.0",
+  "description": "Offline, zero-network MIT MCP server implementing 6 deterministic e-commerce tools: GS1 GTIN validator, Product JSON-LD checker, Google/Meta shopping feed auditor, ABC inventory & reorder planner, ad safe-zone checker, and 2026-2027 retail calendar (.ics).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "gmv-ecommerce-toolkit-mcp": "./bin/ecommerce-toolkit-mcp.mjs"
+  },
+  "main": "./src/server.mjs",
+  "files": [
+    "bin/",
+    "src/",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/ecommerce-toolkit-mcp.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check bin/ecommerce-toolkit-mcp.mjs src/*.mjs src/tools/*.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gmvdotdev/ecommerce-toolkit-mcp.git"
+  },
+  "homepage": "https://gmv.dev/free-tools",
+  "bugs": {
+    "url": "https://github.com/gmvdotdev/ecommerce-toolkit-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "ecommerce",
+    "shopify",
+    "google-merchant-center",
+    "gtin",
+    "json-ld",
+    "inventory-management",
+    "tiktok-ads",
+    "ai-agents",
+    "offline-first"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  }
+}
