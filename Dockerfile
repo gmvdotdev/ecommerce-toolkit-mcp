@@ -5,7 +5,8 @@ LABEL org.opencontainers.image.title="gmv-ecommerce-toolkit-mcp" \
       org.opencontainers.image.url="https://gmv.dev/free-tools" \
       org.opencontainers.image.source="https://github.com/gmvdotdev/ecommerce-toolkit-mcp" \
       org.opencontainers.image.licenses="MIT" \
-      org.opencontainers.image.version="1.0.0"
+      org.opencontainers.image.version="1.0.0" \
+      io.modelcontextprotocol.server.name="dev.gmv/ecommerce-toolkit-mcp"
 
 ENV NODE_ENV=production
 
